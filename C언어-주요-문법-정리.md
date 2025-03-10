@@ -1,6 +1,7 @@
 1. 기본 구조
 c
 복사
+
 #include <stdio.h> // 라이브러리 포함
 
 int main() { // main 함수 - 프로그램의 시작점
