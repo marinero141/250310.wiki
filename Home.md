@@ -1,6 +1,6 @@
 Welcome to the 250310 wiki!
 
-{[C언어 주요 문법 정리]}
+[[C언어 주요 문법 정리]]
 
 [클릭하면 다음으로 이동함.](https://www.daum.net)
 
