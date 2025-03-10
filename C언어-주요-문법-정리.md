@@ -6,11 +6,14 @@ int main () {
 	printf("Hello, World !!!");
 	return 0;
 }
+
 #include <stdio.h> => 표준 입출력 라이브러리, 'stdio.h'를 포함한다.
 int main() {} => 반환값이 없는 main 함수를 선언한다.
 printf("Hello, World !!!"); => 'Hello, World'를 콘솔에 출력한다.
 return 0; => main함수를 마친다.
+
 변수 선언, 입출력
+
 #include <stdio.h>
 
 int main () {
@@ -23,11 +26,14 @@ int main () {
 
 	return 0;
 }
+
 int Value_1 = 0; => int 자료형의 Value_1 변수를 선언하고 초기값을 0으로 한다.
 char Value_2 = 'A'; => char 자료형의 Value_2 변수를 선언하고 초기값을 'A'로 한다.
 float Value_3 = 3.14; => float 자료형의 Value_3 변수를 선언하고 초기값을 3.14로 한다.
 scanf("%d", $Value_1); => 콘솔에서 정수형을 입력받아 Value_1 변수에 저장한다.
+
 함수 선언
+
 #include <stdio.h>
 
 // 반환값과 인수가 없는 함수.
@@ -44,6 +50,7 @@ int main () {
 	print_hello(); // print_hello 함수 호출
 	printf("10 + 5 = %d", get_sum(10, 5)); // get_sum에 매개변수로 10과 5를 넣어 호출.
 }
+
 반복문, 조건문
 반복문
 for문
@@ -68,11 +75,15 @@ int main () {
 	}
 	return 0;
 }
+
 while (i < 5)=> i가 5보다 작은 동안 반복하는 while문 선언.
 printf("%d ", i);=> 반복되는 동안 현재의 i 값을 출력.
 i++;=> i 값을 증가시킴.
+
 조건문
+
 if, else 문
+
 #include <stdio.h>
 
 int main () {
@@ -88,10 +99,13 @@ int main () {
 	}
 	return 0;
 }
+
 if (num > 0)=> num이 양수인지 확인하는 if문 선언.
 else if (num < 0)=> num이 음수인지 확인하는 else if문 선언.
 else=> 위의 조건들이 모두 아닐 때 실행되는 else문 선언.
+
 switch, case문
+
 #include <stdio.h>
 
 int main () {
@@ -111,11 +125,15 @@ int main () {
 	}
 	return 0;
 }
+
 switch (grade)=> 변수 grade의 값에 따라 분기하는 switch문 선언.
 case 'A':, case 'B':, case 'C':=> grade의 값에 따라 다른 메시지 출력.
 default:=> 위의 case들에 해당하지 않는 경우 실행되는 default문 선언.
+
 연산자
+
 기초 연산자
+
 #include <stdio.h>
 
 int main() {
@@ -126,11 +144,14 @@ int main() {
 	printf("나눗셈: %d\n", a / b);
 	return 0;
 }
+
 a + b=> 덧셈 연산.
 a - b=> 뺄셈 연산.
 a * b=> 곱셈 연산.
 a / b=> 나눗셈 연산.
+
 비트 연산자
+
 #include <stdio.h>
 
 int main() {
@@ -141,11 +162,14 @@ int main() {
 	printf("비트 NOT 연산: %d\n", ~a);
 	return 0;
 }
+
 a & b=> AND 비트 연산.
 a | b=> OR 비트 연산.
 a ^ b=> XOR 비트 연산.
 ~a=> 비트 NOT 연산.
+
 삼항 연산자
+
 #include <stdio.h>
 
 int main() {
@@ -154,9 +178,11 @@ int main() {
 	printf("최댓값: %d\n", max);
 	return 0;
 }
+
 (a > b) ? a : b=> a가 b보다 크면 a를, 그렇지 않으면 b를 선택하는 삼항 연산자 사용.
 변수, 자료형
 기초 자료형
+
 #include <stdio.h>
 
 int main() {
@@ -167,12 +193,15 @@ int main() {
 	double doubleVar = 3.1415;
 	return 0;
 }
+
 int integerVar = 10;=> 정수 자료형 변수 선언.
 long long int longIntegerVar = 100; => 더 큰 범위의 정수 자료형 변수 선언.
 char charVar = 'A';=> 문자 자료형 변수 선언.
 float floatVar = 3.14;=> 실수 자료형 변수 선언.
 double doubleVar = 3.1415;=> 더 큰 범위의 실수 자료형 변수 선언.
+
 배열
+
 #include <stdio.h>
 
 int main() {
@@ -190,9 +219,12 @@ int main() {
     }
     return 0;
 }
+
 int intArray[5] = {1, 2, 3, 4, 5}; => 크기가 5인 정수형 일차원 배열 선언 및 초기화.
 int matrix[2][3] = {{1, 2, 3}, {4, 5, 6}} => 크기가 2X3인 정수형 이차원 배열 선언 및 초기화.
+
 문자열
+
 #include <stdio.h>
 #include <string.h>
 
@@ -208,8 +240,11 @@ int main() {
     
     return 0;
 }
+
 #include <string.h> => 문자열 라이브러리
+
 지역변수, 전역변수
+
 #include <stdio.h>
 
 int globalVar = 20; // 전역 변수
@@ -217,9 +252,12 @@ int main() {
 	int localVar = 30; // 지역 변수
 	return 0;
 }
+
 int globalVar = 20;=> 전역 변수 선언.
 int localVar = 30;=> 지역 변수 선언.
+
 심화 자료형
+
 #include <stdio.h>
 
 struct Point {
@@ -254,10 +292,13 @@ int main() {
 
     return 0;
 }
+
 struct Point { int x; int y; }; => 구조체 선언. ( 자료형 교차선택 가능. )
 enum Hand { Rock, Scissors, Paper }; => 열거체 선언. ( 첫 항목부터 0, 1, 2 할당. )
 구조체, 열거체 선언 후에는 변수처럼 생성 가능.
+
 동적할당
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -280,12 +321,15 @@ int main() {
 	
 	return 0;
 }
+
 int *dynamicVar;=> 정수형 포인터 변수 선언.
 dynamicVar = (int *)malloc(sizeof(int));=> 동적으로 메모리 할당.
 *dynamicVar = 40;=> 할당된 메모리에 값 할당.
 free(dynamicVar);=> 동적으로 할당된 메모리 해제.
 dynamicArr = (int *)malloc(5 * sizeof(int)); => 길이가 5인 배열 동적 할당.
+
 포인터
+
 #include <stdio.h>
 
 int add(int a, int b) {
@@ -312,6 +356,7 @@ int main() {
 	
 	return 0;
 }
+
 int var = 50;=> 정수형 변수 선언.
 int *ptr;=> 정수형 포인터 변수 선언.
 ptr = &var;=> 포인터에 변수의 주소를 할당. > scanf에서 변수 앞에 &를 붙이는 이유, 타 함수에서 지역변수에 직접 접근 불가 -> 주소 전달
@@ -319,8 +364,11 @@ ptr = &var;=> 포인터에 변수의 주소를 할당. > scanf에서 변수 앞�
 배열의 포인터는 기본적으로 배열의 첫 요소를 저장함. 다음 인덱스의 주소는 이전 인덱스의 주소+1임.
 int (*operation)(int a, int b); => 반환형이 int이고 정수형 변수 a와 b를 매개변수로 갖는 포인터 변수 'operation' 선언.
 포인터에 sum함수의 주소를 할당.
+
 파일 입출력
+
 파일 쓰기
+
 #include <stdio.h>
 
 int main() {
@@ -339,7 +387,9 @@ int main() {
 
     return 0;
 }
+
 파일 읽기
+
 #include <stdio.h>
 
 int main() {
